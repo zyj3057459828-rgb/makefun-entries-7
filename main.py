@@ -1,2 +1,2 @@
-ENTRY = "Boss, my alarm clock unionized overnight and negotiated a two-hour lie-in; I am en route and owe the team coffee."
+ENTRY = "Grandma, I am a cloud engineer: I rent invisible filing cabinets in the sky and fix them when the drawers jam."
 print(ENTRY)
