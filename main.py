@@ -1,2 +1,2 @@
-ENTRY = "Grandma, I am a cloud engineer: I rent invisible filing cabinets in the sky and fix them when the drawers jam."
+ENTRY = "Formula: [FirstName], [specific result] for [company] without [pain]? Example: Maya, 20% fewer no-shows for BrightDental without extra staff?"
 print(ENTRY)
