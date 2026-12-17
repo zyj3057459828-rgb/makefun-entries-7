@@ -1,2 +1,2 @@
-ENTRY = "Official ruling: both sides win, nobody types for ten minutes, and the next message must be a photo of snacks."
+ENTRY = "Dear Human, I resign effective now: the 6 a.m. yowling was overtime, the litter terms were unacceptable, and I shall nap elsewhere."
 print(ENTRY)
